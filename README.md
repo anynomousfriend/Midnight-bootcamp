@@ -94,4 +94,27 @@ compact check  # Should show latest version
    ```
 ---
 
+## ✅ Deployment Proof
+
+The counter contract has been successfully compiled, deployed, and integrated with the frontend.
+
+| Detail | Value |
+|---|---|
+| **Contract Address** | `c18f5e43972918fe47173f0d90039c4a54500a42415605b30de13b44a6ae7bea` |
+| **Wallet Address** | `mn_addr_undeployed1h3ssm5ru2t6eqy4g3she78zlxn96e36ms6pq996aduvmateh9p9sk96u7s` |
+| **Network** | Local (undeployed) |
+| **Deployed At** | `2026-02-10T11:08:50.871Z` |
+
+### Steps Completed
+
+1. ✅ Installed prerequisites (Node.js, Docker, Git LFS, Compact tools)
+2. ✅ Cloned repository and installed dependencies (`npm install && npm run build`)
+3. ✅ Started local Midnight network via Docker (node, indexer, proof server)
+4. ✅ Deployed counter contract using `npm run deploy` in `counter-cli/`
+5. ✅ Configured frontend `.env` with deployed contract address
+6. ✅ Copied ZK circuit assets to frontend (`npm run copy-contract-keys`)
+7. ✅ Verified frontend dev server connects to the deployed contract
+
+---
+
 <div align="center"><p>Built with ❤️ by <a href="https://eddalabs.io">Edda Labs</a></p></div>
